@@ -1,0 +1,20 @@
+{
+  "name": "pymatgen_analysis_defects",
+  "package": "pymatgen-analysis-defects",
+  "version": "1.0.0",
+  "title": "مكتبة pymatgen_analysis_defects للغة APL",
+  "description": "مكتبة pymatgen للغة APL. كلمات عربية للغة APL تلف حزمة pymatgen.",
+  "entry": "pymatgen_analysis_defects_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymatgen-analysis-defects"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymatgen_analysis_defects"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymatgen_analysis_defects"
+}
