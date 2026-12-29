@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة pymatgen_analysis_defects للغة APL
 
 مكتبة pymatgen للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymatgen`.
